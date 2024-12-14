@@ -1,5 +1,7 @@
 Welcome to the mock-arturia-controller wiki!
 
+![image](https://github.com/user-attachments/assets/53c7d1a7-5131-410a-9fa1-c0390b5573e3)
+
 ## Devices
 
 | Short Name | USB Vendor ID | USB Product ID | USB Manufacturer String | USB Product String (how it shows up in `lsusb`) | MIDI Interface Name (how it shows up in MiniLab MIDI settings) | Manual | Supported |
@@ -27,8 +29,6 @@ Welcome to the mock-arturia-controller wiki!
 | MiniLab 3 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
 
 ## In "AnalogLab" mode (__not__ "DAW mode" or "MCU mode" or "User mode")
-
-![image](https://github.com/user-attachments/assets/9f32585b-5971-4aa6-a972-5f219072adb5)
 
 "(tbc)" = To be confirmed (by an actual owner of the device). These are guesses that seem to work but should be checked with actual hardware.
 
