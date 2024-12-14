@@ -8,9 +8,9 @@ Welcome to the mock-arturia-controller wiki!
 
 | Short Name | USB Vendor ID | USB Product ID | USB Manufacturer String | USB Product String (how it shows up in `lsusb`) | MIDI Interface Name (how it shows up in MiniLab MIDI settings) | Manual | Supported |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| KeyLab 25 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
-| KeyLab 49 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
-| KeyLab 61 | `0x1c75` | `0x0285` | `Arturia` | `KeyLab 61` | `KeyLab 61` | [Manual](https://www.arturia.com/support/manuals) | |
+| KeyLab 25 | `0x1c75` |  | `Arturia` | `KeyLab 25` | `KeyLab 25` | [Manual](https://downloads.arturia.com/products/keylab/manual/Keylab_Manual_EN_20140701.pdf) | |
+| KeyLab 49 | `0x1c75` |  | `Arturia` | `KeyLab 49` | `KeyLab 49` | [Manual](https://downloads.arturia.com/products/keylab/manual/Keylab_Manual_EN_20140701.pdf) | |
+| KeyLab 61 | `0x1c75` | `0x0285` | `Arturia` | `KeyLab 61` | `KeyLab 61` | [Manual](https://downloads.arturia.com/products/keylab/manual/Keylab_Manual_EN_20140701.pdf) | |
 | KeyLab 88 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
 | KeyLab Essential 25 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
 | KeyLab Essential 49 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
