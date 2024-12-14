@@ -15,9 +15,8 @@ Welcome to the mock-arturia-controller wiki!
 | KeyLab Essential 25 |  |  |  |  |  | [Manual](https://downloads.arturia.com/products/keylab-essential-49/manual/keylab-essential_Manual_1_0_0_EN.pdf) | |
 | KeyLab Essential 49 |  |  |  |  |  | [Manual](https://downloads.arturia.com/products/keylab-essential-49/manual/keylab-essential_Manual_1_0_0_EN.pdf) | |
 | KeyLab Essential 61 | `0x1c75` | `0x028a` | `Arturia` | `Arturia KeyLab Essential 61` (tbc) | `Arturia KeyLab Essential 61` (tbc) | [Manual](https://downloads.arturia.com/products/keylab-essential-49/manual/keylab-essential_Manual_1_0_0_EN.pdf) | |
-| KeyLab Essential 49 MK3  |  |  |  |  |  | [Manual](https://dl.arturia.net/products/keylab-essential-49-mk3/manual/keylab-essential-mk3_Manual_1_1_6_EN.pdf) | Later? (graphical display) |
-| KeyLab Essential 61 MK3  |  |  |  |  |  |  |
-| KeyLab Essential 88 |  |  |  |  |  |  | |
+| KeyLab Essential 49 mk3  |  |  |  |  |  | [Manual](https://dl.arturia.net/products/keylab-essential-49-mk3/manual/keylab-essential-mk3_Manual_1_1_6_EN.pdf) | Later? (graphical display) |
+| KeyLab Essential 61 mk3  |  |  |  |  |  | [Manual](https://dl.arturia.net/products/keylab-essential-49-mk3/manual/keylab-essential-mk3_Manual_1_1_6_EN.pdf) | Later? (graphical display) |
 | KeyLab mkII 25 |  |  |  |  |  | [Manual](https://downloads.arturia.com/products/keylab-49-mkII/manual/keylab-mk2_Manual_1_0_0_EN.pdf) | |
 | KeyLab mkII 49 |  |  |  |  |  | [Manual](https://downloads.arturia.com/products/keylab-49-mkII/manual/keylab-mk2_Manual_1_0_0_EN.pdf) | |
 | KeyLab mkII 61 | `0x1c75` | `0x028b` | `Arturia` | `KeyLab mkII 61` | `KeyLab mkII 61 MIDI` | [Manual](https://downloads.arturia.com/products/keylab-49-mkII/manual/keylab-mk2_Manual_1_0_0_EN.pdf) | Partial |
@@ -45,7 +44,6 @@ Welcome to the mock-arturia-controller wiki!
 | KeyLab Essential 25 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 49 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 61 | CC 28 value 1 (tbc) | CC 29 value 1 (tbc) | CC 116 value 64 (tbc) | CC 117 value 64 (tbc) | Not pressed down: CC 29 value 1 (tbc), pressed down: ? | Not pressed down: CC 28 value 1 (tbc), pressed down: ? | CC 117 value 1 (tbc) |  |
-| KeyLab Essential 88 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 25 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 49 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 61 |  |  |  |  |  |  |  |  |
@@ -72,7 +70,6 @@ Welcome to the mock-arturia-controller wiki!
 | KeyLab Essential 25 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 49 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 61 |  |  |  |  |  |  |  |  |
-| KeyLab Essential 88 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 25 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 49 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 61 |  |  |  |  |  |  |  |  |
