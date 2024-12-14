@@ -28,7 +28,7 @@ Welcome to the mock-arturia-controller wiki!
 
 ### In "Preset" mode
 
-| Short Name | <- | -> | Category | Preset | Encoder counter-clockwise | Encoder clockwise | Encoder click | Comments |
+| Short Name | <- button | -> button | Category | Preset | Encoder counter-clockwise | Encoder clockwise | Encoder click | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | KeyLab 25 |  |  |  |  |  |  |  |  |
 | KeyLab 49 |  |  |  |  |  |  |  |  |
@@ -51,7 +51,7 @@ Welcome to the mock-arturia-controller wiki!
 
 ### In "Category" mode
 
-| Short Name | <- | -> | Category | Preset | Encoder counter-clockwise | Encoder clockwise | Encoder click | Comments |
+| Short Name |  <- button | -> button | Category | Preset | Encoder counter-clockwise | Encoder clockwise | Encoder click | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | KeyLab 25 |  |  |  |  |  |  |  |  |
 | KeyLab 49 |  |  |  |  |  |  |  |  |
