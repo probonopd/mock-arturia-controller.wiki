@@ -11,24 +11,24 @@ Welcome to the mock-arturia-controller wiki!
 | KeyLab 25 | `0x1c75` |  | `Arturia` | `KeyLab 25` | `KeyLab 25` | [Manual](https://downloads.arturia.com/products/keylab/manual/Keylab_Manual_EN_20140701.pdf) | |
 | KeyLab 49 | `0x1c75` |  | `Arturia` | `KeyLab 49` | `KeyLab 49` | [Manual](https://downloads.arturia.com/products/keylab/manual/Keylab_Manual_EN_20140701.pdf) | |
 | KeyLab 61 | `0x1c75` | `0x0285` | `Arturia` | `KeyLab 61` | `KeyLab 61` | [Manual](https://downloads.arturia.com/products/keylab/manual/Keylab_Manual_EN_20140701.pdf) | |
-| KeyLab 88 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
+| KeyLab 88 |  |  |  |  |  |   | |
 | KeyLab Essential 25 |  |  |  |  |  | [Manual](https://downloads.arturia.com/products/keylab-essential-49/manual/keylab-essential_Manual_1_0_0_EN.pdf) | |
 | KeyLab Essential 49 |  |  |  |  |  | [Manual](https://downloads.arturia.com/products/keylab-essential-49/manual/keylab-essential_Manual_1_0_0_EN.pdf) | |
 | KeyLab Essential 61 | `0x1c75` | `0x028a` | `Arturia` | `Arturia KeyLab Essential 61` (tbc) | `Arturia KeyLab Essential 61` (tbc) | [Manual](https://downloads.arturia.com/products/keylab-essential-49/manual/keylab-essential_Manual_1_0_0_EN.pdf) | |
-| KeyLab Essential 49 MK3  |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Later? (graphical display) |
-| KeyLab Essential 61 MK3  |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Later? (graphical display) |
-| KeyLab Essential 88 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
-| KeyLab mkII 25 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
-| KeyLab mkII 49 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
-| KeyLab mkII 61 | `0x1c75` | `0x028b` | `Arturia` | `KeyLab mkII 61` | `KeyLab mkII 61 MIDI` | [Manual](https://www.arturia.com/support/manuals) | Partial |
-| KeyLab mkII 88 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
-| KeyStep |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Out of scope (no display) |
-| KeyStep 37 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Out of scope (no display) |
-| KeyStep Pro |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
-| MicroLab |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Out of scope (no display) |
-| MiniLab |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Out of scope (no display) |
-| MiniLab mkII |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Out of scope (no display) |
-| MiniLab 3 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
+| KeyLab Essential 49 MK3  |  |  |  |  |  |   | Later? (graphical display) |
+| KeyLab Essential 61 MK3  |  |  |  |  |  |   | Later? (graphical display) |
+| KeyLab Essential 88 |  |  |  |  |  |   | |
+| KeyLab mkII 25 |  |  |  |  |  | [Manual](https://downloads.arturia.com/products/keylab-49-mkII/manual/keylab-mk2_Manual_1_0_0_EN.pdf) | |
+| KeyLab mkII 49 |  |  |  |  |  | [Manual](https://downloads.arturia.com/products/keylab-49-mkII/manual/keylab-mk2_Manual_1_0_0_EN.pdf) | |
+| KeyLab mkII 61 | `0x1c75` | `0x028b` | `Arturia` | `KeyLab mkII 61` | `KeyLab mkII 61 MIDI` | [Manual](https://downloads.arturia.com/products/keylab-49-mkII/manual/keylab-mk2_Manual_1_0_0_EN.pdf) | Partial |
+| KeyLab mkII 88 |  |  |  |  |  | [Manual](https://downloads.arturia.com/products/keylab-49-mkII/manual/keylab-mk2_Manual_1_0_0_EN.pdf) | |
+| KeyStep |  |  |  |  |  |   | Out of scope (no display) |
+| KeyStep 37 |  |  |  |  |  |   | Out of scope (no display) |
+| KeyStep Pro |  |  |  |  |  |   | |
+| MicroLab |  |  |  |  |  |   | Out of scope (no display) |
+| MiniLab |  |  |  |  |  |   | Out of scope (no display) |
+| MiniLab mkII |  |  |  |  |  |   | Out of scope (no display) |
+| MiniLab 3 |  |  |  |  |  |   | |
 
 ## In "AnalogLab" mode (__not__ "DAW mode" or "MCU mode" or "User mode")
 
