@@ -42,12 +42,18 @@ Welcome to the mock-arturia-controller wiki!
 | KeyLab mkII 49 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 61 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 88 |  |  |  |  |  |  |  |  |
+
+| Short Name | Button name | Button name | Button name | Button name | Button name | Button name | Button name | Comments |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | KeyStep |  |  |  |  |  |  |  |  |
 | KeyStep 37 |  |  |  |  |  |  |  |  |
 | KeyStep Pro |  |  |  |  |  |  |  |  |
-| MicroLab |  |  |  |  |  |  |  |  |
+
+| Short Name | Button 1 below display | Button 2 below display | Button 3 below display | Button 4 below display| Encoder counter-clockwise | Encoder clockwise | Encoder click | Comments |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | MiniLab |  |  |  |  |  |  |  |  |
 | MiniLab mkII |  |  |  |  |  |  |  |  |
+| MiniLab 3 |  |  |  |  |  |  |  |  |
 
 ### In "Category" mode
 
@@ -65,9 +71,15 @@ Welcome to the mock-arturia-controller wiki!
 | KeyLab mkII 49 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 61 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 88 |  |  |  |  |  |  |  |  |
+
+| Short Name | Button name | Button name | Button name | Button name | Button name | Button name | Button name | Comments |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | KeyStep |  |  |  |  |  |  |  |  |
 | KeyStep 37 |  |  |  |  |  |  |  |  |
 | KeyStep Pro |  |  |  |  |  |  |  |  |
-| MicroLab |  |  |  |  |  |  |  |  |
+
+| Short Name | Button 1 below display | Button 2 below display | Button 3 below display | Button 4 below display| Encoder counter-clockwise | Encoder clockwise | Encoder click | Comments |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | MiniLab |  |  |  |  |  |  |  |  |
 | MiniLab mkII |  |  |  |  |  |  |  |  |
+| MiniLab 3 |  |  |  |  |  |  |  |  |
