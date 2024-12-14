@@ -28,6 +28,8 @@ Welcome to the mock-arturia-controller wiki!
 
 ## In "AnalogLab" mode (__not__ "DAW mode" or "MCU mode" or "User mode")
 
+![image](https://github.com/user-attachments/assets/9f32585b-5971-4aa6-a972-5f219072adb5)
+
 "(tbc)" = To be confirmed (by an actual owner of the device). These are guesses that seem to work but should be checked with actual hardware.
 
 ### While "Preset" is lit up (when browsing through presets)
