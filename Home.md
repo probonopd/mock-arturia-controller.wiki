@@ -38,7 +38,7 @@ Welcome to the mock-arturia-controller wiki!
 | KeyLab 88 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 25 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 49 |  |  |  |  |  |  |  |  |
-| KeyLab Essential 61 | CC 28 value 1 (tbc) | CC 29 value 1 (tbc) | CC 116 value 64 (tbc) | CC 117 value 64 (tbc) |  | CC 117 value 1 (tbc) | CC 117 value 1 (tbc) |  |
+| KeyLab Essential 61 | CC 28 value 1 (tbc) | CC 29 value 1 (tbc) | CC 116 value 64 (tbc) | CC 117 value 64 (tbc) | CC 29 value 1 | CC 28 value 1 | CC 117 value 1 (tbc) |  |
 | KeyLab Essential 88 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 25 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 49 |  |  |  |  |  |  |  |  |
