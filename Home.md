@@ -26,6 +26,8 @@ Welcome to the mock-arturia-controller wiki!
 
 ## In "AnalogLab" mode (__not__ "DAW mode" or "MCU mode" or "User mode")
 
+"(tbc)" = To be confirmed (by an actual owner of the device). These are guesses that seem to work but should be checked with actual hardware.
+
 ### While "Preset" is lit up (when browsing through presets)
 
 | Short Name | <- button | -> button | Category | Preset | Encoder counter-clockwise | Encoder clockwise | Encoder click | Comments |
@@ -36,7 +38,7 @@ Welcome to the mock-arturia-controller wiki!
 | KeyLab 88 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 25 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 49 |  |  |  |  |  |  |  |  |
-| KeyLab Essential 61 |  |  |  |  |  |  |  |  |
+| KeyLab Essential 61 | CC 28 value 1 (tbc) | CC 29 value 1 (tbc) | CC 116 value 64 (tbc) |  |  | CC 117 value 1 (tbc) |  |  |
 | KeyLab Essential 88 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 25 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 49 |  |  |  |  |  |  |  |  |
