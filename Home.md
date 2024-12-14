@@ -26,7 +26,7 @@ Welcome to the mock-arturia-controller wiki!
 
 ## In "AnalogLab" mode (__not__ "DAW mode" or "MCU mode" or "User mode")
 
-### In "Preset" mode
+### While "Preset" is lit up (when browsing through presets)
 
 | Short Name | <- button | -> button | Category | Preset | Encoder counter-clockwise | Encoder clockwise | Encoder click | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ Welcome to the mock-arturia-controller wiki!
 | MiniLab mkII |  |  |  |  |  |  |  |  |
 | MiniLab 3 |  |  |  |  |  |  |  |  |
 
-### In "Category" mode
+### While "Category" is lit up (while navigating through the menu)
 
 | Short Name |  <- button | -> button | Category | Preset | Encoder counter-clockwise | Encoder clockwise | Encoder click | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
