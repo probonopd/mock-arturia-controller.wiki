@@ -11,17 +11,19 @@ Welcome to the mock-arturia-controller wiki!
 | KeyLab Essential 25 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
 | KeyLab Essential 49 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
 | KeyLab Essential 61 | `0x1c75` | `0x028a` | `Arturia` | `Arturia KeyLab Essential 61` (tbc) | `Arturia KeyLab Essential 61` (tbc) | [Manual](https://www.arturia.com/support/manuals) | |
+| KeyLab Essential 49 MK3  |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Later? (graphical display) |
+| KeyLab Essential 61 MK3  |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Later? (graphical display) |
 | KeyLab Essential 88 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
 | KeyLab mkII 25 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
 | KeyLab mkII 49 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
 | KeyLab mkII 61 | `0x1c75` | `0x028b` | `Arturia` | `KeyLab mkII 61` | `KeyLab mkII 61 MIDI` | [Manual](https://www.arturia.com/support/manuals) | Partial |
 | KeyLab mkII 88 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
-| KeyStep |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
-| KeyStep 37 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
+| KeyStep |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Out of scope (no display) |
+| KeyStep 37 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Out of scope (no display) |
 | KeyStep Pro |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
-| MicroLab |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Out of scope |
-| MiniLab |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
-| MiniLab mkII |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
+| MicroLab |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Out of scope (no display) |
+| MiniLab |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Out of scope (no display) |
+| MiniLab mkII |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | Out of scope (no display) |
 | MiniLab 3 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
 
 ## In "AnalogLab" mode (__not__ "DAW mode" or "MCU mode" or "User mode")
@@ -53,8 +55,8 @@ Welcome to the mock-arturia-controller wiki!
 
 | Short Name | Button 1 below display | Button 2 below display | Button 3 below display | Button 4 below display| Encoder counter-clockwise | Encoder clockwise | Encoder click | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MiniLab |  |  |  |  |  |  |  |  |
-| MiniLab mkII |  |  |  |  |  |  |  |  |
+| KeyLab Essential 49 MK3 |  |  |  |  |  |  |  |  |
+| KeyLab Essential 61 MK3 |  |  |  |  |  |  |  |  |
 | MiniLab 3 |  |  |  |  |  |  |  |  |
 
 ### While "Category" is lit up (while navigating through the menu)
@@ -82,6 +84,6 @@ Welcome to the mock-arturia-controller wiki!
 
 | Short Name | Button 1 below display | Button 2 below display | Button 3 below display | Button 4 below display| Encoder counter-clockwise | Encoder clockwise | Encoder click | Comments |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MiniLab |  |  |  |  |  |  |  |  |
-| MiniLab mkII |  |  |  |  |  |  |  |  |
+| KeyLab Essential 49 MK3 |  |  |  |  |  |  |  |  |
+| KeyLab Essential 61 MK3 |  |  |  |  |  |  |  |  |
 | MiniLab 3 |  |  |  |  |  |  |  |  |
