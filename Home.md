@@ -2,7 +2,7 @@ Welcome to the mock-arturia-controller wiki!
 
 ## Devices
 
-| Short Name | USB Vendor ID | USB Product ID | USB Manufacturer String | USB Product String | MIDI Interface Name | Manual | Supported |
+| Short Name | USB Vendor ID | USB Product ID | USB Manufacturer String | USB Product String (how it shows up in `lsusb`) | MIDI Interface Name (how it shows up in MiniLab MIDI settings) | Manual | Supported |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | KeyLab 25 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
 | KeyLab 49 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
