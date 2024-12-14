@@ -23,3 +23,51 @@ Welcome to the mock-arturia-controller wiki!
 | MiniLab |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
 | MiniLab mkII |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
 | MiniLab 3 |  |  |  |  |  | [Manual](https://www.arturia.com/support/manuals) | |
+
+## In "AnalogLab" mode (__not__ "DAW mode" or "MCU mode" or "User mode")
+
+### In "Preset" mode
+
+| Short Name | <- | -> | Category | Preset | Encoder counter-clockwise | Encoder clockwise | Encoder click | Comments |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| KeyLab 25 |  |  |  |  |  |  |  |  |
+| KeyLab 49 |  |  |  |  |  |  |  |  |
+| KeyLab 61 |  |  |  |  |  |  |  |  |
+| KeyLab 88 |  |  |  |  |  |  |  |  |
+| KeyLab Essential 25 |  |  |  |  |  |  |  |  |
+| KeyLab Essential 49 |  |  |  |  |  |  |  |  |
+| KeyLab Essential 61 |  |  |  |  |  |  |  |  |
+| KeyLab Essential 88 |  |  |  |  |  |  |  |  |
+| KeyLab mkII 25 |  |  |  |  |  |  |  |  |
+| KeyLab mkII 49 |  |  |  |  |  |  |  |  |
+| KeyLab mkII 61 |  |  |  |  |  |  |  |  |
+| KeyLab mkII 88 |  |  |  |  |  |  |  |  |
+| KeyStep |  |  |  |  |  |  |  |  |
+| KeyStep 37 |  |  |  |  |  |  |  |  |
+| KeyStep Pro |  |  |  |  |  |  |  |  |
+| MicroLab |  |  |  |  |  |  |  |  |
+| MiniLab |  |  |  |  |  |  |  |  |
+| MiniLab mkII |  |  |  |  |  |  |  |  |
+
+### In "Category" mode
+
+| Short Name | <- | -> | Category | Preset | Encoder counter-clockwise | Encoder clockwise | Encoder click | Comments |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| KeyLab 25 |  |  |  |  |  |  |  |  |
+| KeyLab 49 |  |  |  |  |  |  |  |  |
+| KeyLab 61 |  |  |  |  |  |  |  |  |
+| KeyLab 88 |  |  |  |  |  |  |  |  |
+| KeyLab Essential 25 |  |  |  |  |  |  |  |  |
+| KeyLab Essential 49 |  |  |  |  |  |  |  |  |
+| KeyLab Essential 61 |  |  |  |  |  |  |  |  |
+| KeyLab Essential 88 |  |  |  |  |  |  |  |  |
+| KeyLab mkII 25 |  |  |  |  |  |  |  |  |
+| KeyLab mkII 49 |  |  |  |  |  |  |  |  |
+| KeyLab mkII 61 |  |  |  |  |  |  |  |  |
+| KeyLab mkII 88 |  |  |  |  |  |  |  |  |
+| KeyStep |  |  |  |  |  |  |  |  |
+| KeyStep 37 |  |  |  |  |  |  |  |  |
+| KeyStep Pro |  |  |  |  |  |  |  |  |
+| MicroLab |  |  |  |  |  |  |  |  |
+| MiniLab |  |  |  |  |  |  |  |  |
+| MiniLab mkII |  |  |  |  |  |  |  |  |
