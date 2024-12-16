@@ -43,7 +43,7 @@ Welcome to the mock-arturia-controller wiki!
 | KeyLab 88 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 25 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 49 |  |  |  |  |  |  |  |  |
-| KeyLab Essential 61 | CC 28 value 1 (tbc) | CC 29 value 1 (tbc) | CC 116 value 64 (tbc) | CC 117 value 64 (tbc) | Not pressed down: CC 29 value 1 (tbc), pressed down: ? | Not pressed down: CC 28 value 1 (tbc), pressed down: ? | CC 117 value 1 (tbc) |  |
+| KeyLab Essential 61 | CC 28 value 127 | CC 29 value 127 | CC 116 value 127 | CC 117 value 127 | CC 114 value 64+63 (same when pressed down) | CC 114 value 64+65 (same when pressed down) | CC 115 value 127 | [Verified](https://github.com/probonopd/MiniDexed/discussions/776#discussioncomment-11579110) |
 | KeyLab mkII 25 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 49 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 61 |  |  |  |  |  |  |  |  |
@@ -69,7 +69,7 @@ Welcome to the mock-arturia-controller wiki!
 | KeyLab 88 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 25 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 49 |  |  |  |  |  |  |  |  |
-| KeyLab Essential 61 |  |  |  |  |  |  |  |  |
+| KeyLab Essential 61 | CC 28 value 127 | CC 29 value 127 | CC 116 value 127 | CC 117 value 127 | CC 112 value 64+63 (same when pressed down) | CC 112 value 64+65 (same when pressed down) | CC 113 value 127 | [Verified](https://github.com/probonopd/MiniDexed/discussions/776#discussioncomment-11579110) |
 | KeyLab mkII 25 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 49 |  |  |  |  |  |  |  |  |
 | KeyLab mkII 61 |  |  |  |  |  |  |  |  |
