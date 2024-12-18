@@ -27,7 +27,7 @@ Welcome to the mock-arturia-controller wiki!
 | MicroLab |  |  |  |  |  |   | Out of scope (no display) |
 | MiniLab |  |  |  |  |  |   | Out of scope (no display) |
 | MiniLab mkII |  |  |  |  |  |   | Out of scope (no display) |
-| MiniLab 3 |  |  |  |  |  |   | |
+| MiniLab 3 | 1c75 | 220b | Arturia | Minilab3 | IO  hw:2,0,0  Minilab3 Minilab3 MIDI<br>IO  hw:2,0,1  Minilab3 Minilab3 DIN THRU<br>IO  hw:2,0,2  Minilab3 Minilab3 MCU/HUI<br>IO  hw:2,0,3  Minilab3 Minilab3 ALV | [Manual](https://dl.arturia.net/products/minilab-3/manual/minilab-3_Manual_1_0_5_EN.pdf)  | |
 
 ## In "AnalogLab" mode (__not__ "DAW mode" or "MCU mode" or "User mode")
 
@@ -57,7 +57,7 @@ Welcome to the mock-arturia-controller wiki!
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | KeyLab Essential 49 MK3 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 61 MK3 |  |  |  |  |  |  |  |  |
-| MiniLab 3 |  |  |  |  |  |  |  |  |
+| MiniLab 3 |  |  |  |  | CC 144: 64 then 62 or 61  | CC 114: 64 then 65 or 66    | CC 115: down=127 up=0 |  |
 
 ### While "Category" is lit up (while navigating through the menu)
 
