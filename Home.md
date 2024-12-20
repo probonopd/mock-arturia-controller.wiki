@@ -27,7 +27,7 @@ Welcome to the mock-arturia-controller wiki!
 | MicroLab |  |  |  |  |  |   | Out of scope (no display) |
 | MiniLab |  |  |  |  |  |   | Out of scope (no display) |
 | MiniLab mkII |  |  |  |  |  |   | Out of scope (no display) |
-| MiniLab 3 | 1c75 | 220b | Arturia | Minilab3 | IO  hw:2,0,0  Minilab3 Minilab3 MIDI<br>IO  hw:2,0,1  Minilab3 Minilab3 DIN THRU<br>IO  hw:2,0,2  Minilab3 Minilab3 MCU/HUI<br>IO  hw:2,0,3  Minilab3 Minilab3 ALV | [Manual](https://dl.arturia.net/products/minilab-3/manual/minilab-3_Manual_1_0_5_EN.pdf)  | |
+| Minilab 3 | `0x1c75` | `0x220b` | Arturia | Minilab3 | IO  hw:2,0,0  Minilab3 Minilab3 MIDI<br>IO  hw:2,0,1  Minilab3 Minilab3 DIN THRU<br>IO  hw:2,0,2  Minilab3 Minilab3 MCU/HUI<br>IO  hw:2,0,3  Minilab3 Minilab3 ALV | [Manual](https://dl.arturia.net/products/minilab-3/manual/minilab-3_Manual_1_0_5_EN.pdf) |  NOTE: lower-case "l" in "Minilab"! "Minilab3 MIDI" is seen [here](https://youtu.be/Zcwdv4ZYipw?feature=shared&t=52) and the USB descriptor name [here](https://linux-hardware.org/?device_vendor=Arturia&device_type=sound) |
 
 ## In "AnalogLab" mode (__not__ "DAW mode" or "MCU mode" or "User mode")
 
