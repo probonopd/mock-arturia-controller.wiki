@@ -88,7 +88,7 @@ Welcome to the mock-arturia-controller wiki!
 | KeyLab Essential 61 MK3 |  |  |  |  |  |  |  |  |
 | MiniLab 3 |  |  |  |  |  |  |  |  |
 
-## ## MiniLab 3
+## MiniLab 3
 
 * Other than some earlier products, MiniLab 3 *NEEDS* Arturia USB driver for the display to work in Arturia mode, even for the standalone applications! What does that driver do?
 * There are 4 MIDI ports: "Minilab3 ALV" (Analog Lab V display messages!),  "Minilab3 DIN THRU" (not relevant), "Minilab3 MCU/HUI" (Mackie for DAWs), "Minilab3 MIDI" (playing notes).
@@ -113,3 +113,5 @@ Apparently Analog Lab does NOT let the MiniLab 3:
 This is really lame. Probably this could be easily fixed if Arturia would show submenus for Playlists and Sound Banks when the user presses Shift and rotates the encoder. What were they thinking? This pretty much makes the MiniLab 3 unusuitable for my purpose of operating Analog Lab headless.
 
 Heart gets set/unset on long encoder press; encoder doesn't send a special CC for it
+
+Display SysEx messages can be observed on USB using Wireshark (port "Minilab3 ALV").
