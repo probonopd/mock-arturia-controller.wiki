@@ -1,6 +1,6 @@
 Welcome to the mock-arturia-controller wiki!
 
-| Alphanumeric 26x2 character display, encoder, and 4 labeled buttons: E.g., KeyLab mkII | Graphical display, encoder, and 4 unlabeled buttons: E.g., KeyLab Essential Mk3 | Small graphical OLED display, encoder, and no buttons: E.g., MiniLab Mk3 |
+| Alphanumeric 26x2 character display, encoder, and 4 labeled buttons: E.g., KeyLab mkII | Graphical display, encoder, and 4 unlabeled buttons: E.g., KeyLab Essential Mk3 | Small graphical OLED display, encoder, and no buttons: E.g., MiniLab 3 |
 | --- | --- | --- |
 | ![image](https://github.com/user-attachments/assets/53c7d1a7-5131-410a-9fa1-c0390b5573e3)  | ![image](https://github.com/user-attachments/assets/f9c047d8-ff7a-425a-a7fb-c0ad0740ff8d) | ![image](https://github.com/user-attachments/assets/74e08354-c3ad-49ae-9678-5850b28040a8) |
 
@@ -57,7 +57,10 @@ Welcome to the mock-arturia-controller wiki!
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | KeyLab Essential 49 MK3 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 61 MK3 |  |  |  |  |  |  |  |  |
-| MiniLab 3 |  |  |  |  | CC 144: 64 then 62 or 61  | CC 114: 64 then 65 or 66    | CC 115: down=127 up=0 |  |
+| MiniLab 3 | Shift: 0x09 (button down: 0x7F, button up: 0x00)
+ | n/a | n/a | n/a | CC 114: 64 then 62 (fast turn) or 61 (slow turn) | CC 114: 64 then 65 (slow turn) or 66 (fast turn) | CC 115: down=127 up=0 |  |
+
+(__Note:__ Above some are written in hex and some are written in decimal; these are interchangeable and can be converted into each other)
 
 ### While "Category" is lit up (while navigating through the menu)
 
@@ -84,3 +87,29 @@ Welcome to the mock-arturia-controller wiki!
 | KeyLab Essential 49 MK3 |  |  |  |  |  |  |  |  |
 | KeyLab Essential 61 MK3 |  |  |  |  |  |  |  |  |
 | MiniLab 3 |  |  |  |  |  |  |  |  |
+
+## ## MiniLab 3
+
+* Other than some earlier products, MiniLab 3 *NEEDS* Arturia USB driver for the display to work in Arturia mode, even for the standalone applications! What does that driver do?
+* There are 4 MIDI ports: "Minilab3 ALV" (Analog Lab V display messages!),  "Minilab3 DIN THRU" (not relevant), "Minilab3 MCU/HUI" (Mackie for DAWs), "Minilab3 MIDI" (playing notes).
+* __With the driver, MiniLab 3 Arturia Mode (browsing presets) WORKS in REAPER__ even if we disable all MIDI ports but "Minilab 3 MIDI" - suggesting that 
+the Arturia plugins might be talking to the Arturia MIDI driver, which is in turn talking to the Minilab display?
+
+In Arturia mode, the MiniLab 3 sends the following CCs (verified by observing with MIDI-OX):
+* Encoder: 0x72 without shift being held, 0x70 with shift being held (for each encoder click two CC messages are sent immediately after each other: slow right: 0x40 followed by 0x41, fast right: 0x40 followed by 0x42; slow left: 0x40 followed by 0x3E, fast left: 0x40 followed by 0x3D)
+* Encoder click: 0x73 (button down: 0x7F, button up: 0x00)
+* Knobs: 0x4A, 0x47, 0x4C, 0x4D, 0x5D, 0x12, 0x13, 0x10
+* Faders: 0x52, 0x53, 0x55, 0x11
+* Shift: 0x09 (button down: 0x7F, button up: 0x00)
+* Pads: 0x24 (=C2), 0x25, 0x26, 0x27, 0x28, 0x29, 0x2A, 0x2B (=G2)
+
+Grave limitation:
+
+Apparently Analog Lab does NOT let the MiniLab 3:
+* Select existing Playlists
+* Select existing Sound Banks
+* However, if you click in the UI into a Playlist or Sound Bank, then you can browse inside it using the encoder
+
+This is really lame. Probably this could be easily fixed if Arturia would show submenus for Playlists and Sound Banks when the user presses Shift and rotates the encoder. What were they thinking? This pretty much makes the MiniLab 3 unusuitable for my purpose of operating Analog Lab headless.
+
+Heart gets set/unset on long encoder press; encoder doesn't send a special CC for it
