@@ -105,7 +105,9 @@ In Arturia mode, the MiniLab 3 sends the following CCs (verified by observing wi
 
 ### MIDI implementation chart for faders, pads, and encoders
 
-Source: Arturia "MiniLab 3 - General Questions" page
+Source: Arturia "MiniLab 3 - General Questions" page.
+
+Note that User mode by default is like Arturia mode on the MiniLab 3. If this is the case for all Arturia controllers, it may mean that we can retrieve the CCs for all Arturia controllers from the MIDI Control Center.
 
 | Parameter           | Arturia        | DAWs           | Users          |
 |---------------------|:--------------:|:--------------:|:--------------:|
