@@ -103,6 +103,39 @@ In Arturia mode, the MiniLab 3 sends the following CCs (verified by observing wi
 * Shift: 0x09 (button down: 0x7F, button up: 0x00)
 * Pads: 0x24 (=C2), 0x25, 0x26, 0x27, 0x28, 0x29, 0x2A, 0x2B (=G2)
 
+### MIDI implementation chart for faders, pads, and encoders
+
+Source: Arturia "MiniLab 3 - General Questions" page
+
+| Parameter           | Arturia | DAWs | Users |
+|---------------------|:-------:|:----:|:-----:|
+| Main encoder        | 114     | 28   | 114   |
+| Shift + main encoder| 112     | 29   | 112   |
+| Click main encoder  | 115     | 118  | 115   |
+| Shift + click       | 113     | 119  | 113   |
+| Encoder 1           | 74      | 86   | 74    |
+| Encoder 2           | 71      | 87   | 71    |
+| Encoder 3           | 76      | 89   | 76    |
+| Encoder 4           | 77      | 90   | 77    |
+| Encoder 5           | 93      | 110  | 93    |
+| Encoder 6           | 18      | 111  | 18    |
+| Encoder 7           | 19      | 116  | 19    |
+| Encoder 8           | 16      | 117  | 16    |
+| Fader 1             | 82      | 14   | 82    |
+| Fader 2             | 83      | 15   | 83    |
+| Fader 3             | 85      | 30   | 85    |
+| Fader 4             | 17      | 31   | 17    |
+| Shift               | 9       | 27   | 9     |
+| Pad 1               | 102     | 102  | 102   |
+| Pad 2               | 103     | 103  | 103   |
+| Pad 3               | 104     | 104  | 104   |
+| Pad 4               | 105     | 105  | 105   |
+| Pad 5               | 106     | 106  | 106   |
+| Pad 6               | 107     | 107  | 107   |
+| Pad 7               | 108     | 108  | 108   |
+| Pad 8               | 109     | 109  | 109   |
+
+
 Grave limitation:
 
 Apparently Analog Lab does NOT let the MiniLab 3:
