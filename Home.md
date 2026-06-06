@@ -183,6 +183,14 @@ Display SysEx messages can be observed on USB using Wireshark (port "Minilab3 AL
 
 ## KeyLab Essential Mk3
 
+USB, as per [here](https://linux-hardware.org/?id=usb:1c75-028c):
+
+* ID: `USB 1c75:028c`
+* Class: `fe-01-02`
+* Vendor: `Arturia`
+* Name: `KL Essential 61 mk3`
+* Subsystem: `Arturia`
+
 MIDI ports, as per the manual:
 
 * `KL Essential 61 mk3 MIDI`
@@ -228,4 +236,3 @@ Key mappings, as per MIDI Control Center:
 | Fader 7 | 82 |
 | Fader 8 | 83 |
 | Fader 9 | 85 |
-|  |  |
