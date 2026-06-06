@@ -137,6 +137,37 @@ Note that User mode by default is like Arturia mode on the MiniLab 3. If this is
 | Pad 7               | 108 = 0x6C     | 108 = 0x6C    | 108 = 0x6C    |
 | Pad 8               | 109 = 0x6D     | 109 = 0x6D    | 109 = 0x6D    |
 
+Full ALV display protocol according to [here](https://forum.arturia.com/t/sysex-protocol-documentation/5746/3):
+
+```
+General SYSEX: [0xF0, 0x00, 0x20, 0x6B, 0x7F, 0x42, ...<data>, 0xF7]
+<data> for:
+Memory Request: [0x01, 0x00, 0x40, 0x01] // returns <data>: 
+
+Arturia Test(?): [0x04, 0x01, 0x60, 0x01, 0x31, 0x32, 0x33, 0x00]
+Arturia Connect: [0x04, 0x01, 0x60, 0x01, 0x00, 0x02, 0x00]
+Arturia Disconnect: [0x04, 0x01, 0x60, 0x0A, 0x0A, 0x5F, 0x51, 0x00] followed by [0x02, 0x02, 0x40, 0x6A, 0x10]
+
+DAW Connect: [0x02, 0x02, 0x40, 0x6A, 0x21]
+DAW Disconnect: [0x02, 0x02, 0x40, 0x6A, 0x20]
+
+// r g b = 0-127 
+Set Shift-LED: [0x02, 0x02, 0x16, <id>, <r>, <g>, <b>] // persistent: 0x57 Loop, 0x58 Stop, 0x59 Play, 0x5A Record, 0x5B Tap
+Set PAD LEDs: [0x04, 0x02, 0x16, 0x00] followed by 8x [<r>, <g>, <b>] for each pad // impermanent, mode or bank switch resets to white
+
+Set Display+Text: [0x04, 0x02, 0x60, ...<mode>, ...<line1>, ...<line2>] where
+<mode>: 
+  default: [], 
+  two lines: [0x1F, 0x02, 0x01, 0x00] // seems identical to default?
+  encoder: [0x1F, 0x03, 0x01, <value>, 0x00, 0x00] (value 0-127)
+  fader: [0x1F, 0x04, 0x01, <value>, 0x00, 0x00] (value 0-127)
+  pressure: [0x1F, 0x05, 0x01, <value>, 0x00, 0x00] (value 0-127)
+  leftright: [0x1F, 0x06, 0x01, <???>, <option>, 0x00] // Shows line 2, but not Line1. option 0x00 bottom bar, 0x01 no bar
+  icons: [0x1F, 0x07, 0x01, <top_icon>, <bottom_icon>, 0x01, 0x00] // icons are 0: Empty, 1 Heart, 2 Play, 3 Record, 4 Note, 5 Checkmark
+<line1>: [0x01, ...<up to 30 chars as bytes>, 0x00] // Zero terminated string? Display seems to show about 19 characters
+<line2>: [0x02, ...<up to 30 chars as bytes>, 0x00] // Zero terminated string? Larger font so only 15 characters displayed
+```
+
 Grave limitation:
 
 Apparently Analog Lab does NOT let the MiniLab 3:
