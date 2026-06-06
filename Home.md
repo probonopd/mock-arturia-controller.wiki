@@ -180,3 +180,13 @@ This is really lame. Probably this could be easily fixed if Arturia would show s
 Heart gets set/unset on long encoder press; encoder doesn't send a special CC for it
 
 Display SysEx messages can be observed on USB using Wireshark (port "Minilab3 ALV").
+
+## KeyLab Essential Mk3
+
+Reconstructed from User Guide and MIDI Control Center
+
+MIDI ports, as per the manual:
+• `KL Essential 61 mk3 MIDI`
+• `KL Essential 61 mk3 DINTHRU`
+• `KL Essential 61 mk3 MCU/HUI`
+• `KL Essential 61 mk3 ALV` "Transmits screen messages from Analog Lab V to KeyLab Essential"
