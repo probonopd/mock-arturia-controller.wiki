@@ -96,45 +96,44 @@ Welcome to the mock-arturia-controller wiki!
 the Arturia plugins might be talking to the Arturia MIDI driver, which is in turn talking to the Minilab display?
 
 In Arturia mode, the MiniLab 3 sends the following CCs (verified by observing with MIDI-OX):
-* Encoder: 0x72 without shift being held, 0x70 with shift being held (for each encoder click two CC messages are sent immediately after each other: slow right: 0x40 followed by 0x41, fast right: 0x40 followed by 0x42; slow left: 0x40 followed by 0x3E, fast left: 0x40 followed by 0x3D)
-* Encoder click: 0x73 without shift being held, 0x71 with shoft being held (button down: 0x7F, button up: 0x00)
-* Knobs: 0x4A, 0x47, 0x4C, 0x4D, 0x5D, 0x12, 0x13, 0x10
-* Faders: 0x52, 0x53, 0x55, 0x11
-* Shift: 0x09 (button down: 0x7F, button up: 0x00)
-* Pads: 0x24 (=C2), 0x25, 0x26, 0x27, 0x28, 0x29, 0x2A, 0x2B (=G2)
+* Encoder: 114 = 0x72 without shift being held, 112 = 0x70 with shift being held (for each encoder click two CC messages are sent immediately after each other: slow right: 0x40 = 64 followed by 0x41 = 65, fast right: 0x40 = 64 followed by 0x42 = 66; slow left: 0x40 = 64 followed by 0x3E = 62, fast left: 0x40 = 64 followed by 0x3D = 61)
+* Encoder click: 115 = 0x73 without shift being held, 113 = 0x71 with shoft being held (button down: 0x7F = 127, button up: 0x00 = 0)
+* Knobs: 74 = 0x4A, 71 = 0x47, 76 = 0x4C, 77 = 0x4D, 93 = 0x5D, 18 = 0x12, 19 = 0x13, 16 = 0x10
+* Faders: 82 = 0x52, 83 = 0x53, 85 = 0x55, 17 = 0x11
+* Shift: 9 = 0x09 (button down: 0x7F = 127, button up: 0x00 = 0)
+* Pads: 0x24 = 36 = C2, 0x25 = 37, 0x26 = 38, 0x27 = 39, 0x28 = 40, 0x29 = 41, 0x2A = 42, 0x2B = 43 = G2
 
 ### MIDI implementation chart for faders, pads, and encoders
 
 Source: Arturia "MiniLab 3 - General Questions" page
 
-| Parameter           | Arturia | DAWs | Users |
-|---------------------|:-------:|:----:|:-----:|
-| Main encoder        | 114     | 28   | 114   |
-| Shift + main encoder| 112     | 29   | 112   |
-| Click main encoder  | 115     | 118  | 115   |
-| Shift + click       | 113     | 119  | 113   |
-| Encoder 1           | 74      | 86   | 74    |
-| Encoder 2           | 71      | 87   | 71    |
-| Encoder 3           | 76      | 89   | 76    |
-| Encoder 4           | 77      | 90   | 77    |
-| Encoder 5           | 93      | 110  | 93    |
-| Encoder 6           | 18      | 111  | 18    |
-| Encoder 7           | 19      | 116  | 19    |
-| Encoder 8           | 16      | 117  | 16    |
-| Fader 1             | 82      | 14   | 82    |
-| Fader 2             | 83      | 15   | 83    |
-| Fader 3             | 85      | 30   | 85    |
-| Fader 4             | 17      | 31   | 17    |
-| Shift               | 9       | 27   | 9     |
-| Pad 1               | 102     | 102  | 102   |
-| Pad 2               | 103     | 103  | 103   |
-| Pad 3               | 104     | 104  | 104   |
-| Pad 4               | 105     | 105  | 105   |
-| Pad 5               | 106     | 106  | 106   |
-| Pad 6               | 107     | 107  | 107   |
-| Pad 7               | 108     | 108  | 108   |
-| Pad 8               | 109     | 109  | 109   |
-
+| Parameter           | Arturia        | DAWs           | Users          |
+|---------------------|:--------------:|:--------------:|:--------------:|
+| Main encoder        | 114 = 0x72     | 28 = 0x1C     | 114 = 0x72    |
+| Shift + main encoder| 112 = 0x70     | 29 = 0x1D     | 112 = 0x70    |
+| Click main encoder  | 115 = 0x73     | 118 = 0x76    | 115 = 0x73    |
+| Shift + click       | 113 = 0x71     | 119 = 0x77    | 113 = 0x71    |
+| Encoder 1           | 74 = 0x4A      | 86 = 0x56     | 74 = 0x4A     |
+| Encoder 2           | 71 = 0x47      | 87 = 0x57     | 71 = 0x47     |
+| Encoder 3           | 76 = 0x4C      | 89 = 0x59     | 76 = 0x4C     |
+| Encoder 4           | 77 = 0x4D      | 90 = 0x5A     | 77 = 0x4D     |
+| Encoder 5           | 93 = 0x5D      | 110 = 0x6E    | 93 = 0x5D     |
+| Encoder 6           | 18 = 0x12      | 111 = 0x6F    | 18 = 0x12     |
+| Encoder 7           | 19 = 0x13      | 116 = 0x74    | 19 = 0x13     |
+| Encoder 8           | 16 = 0x10      | 117 = 0x75    | 16 = 0x10     |
+| Fader 1             | 82 = 0x52      | 14 = 0x0E     | 82 = 0x52     |
+| Fader 2             | 83 = 0x53      | 15 = 0x0F     | 83 = 0x53     |
+| Fader 3             | 85 = 0x55      | 30 = 0x1E     | 85 = 0x55     |
+| Fader 4             | 17 = 0x11      | 31 = 0x1F     | 17 = 0x11     |
+| Shift               | 9 = 0x09       | 27 = 0x1B     | 9 = 0x09      |
+| Pad 1               | 102 = 0x66     | 102 = 0x66    | 102 = 0x66    |
+| Pad 2               | 103 = 0x67     | 103 = 0x67    | 103 = 0x67    |
+| Pad 3               | 104 = 0x68     | 104 = 0x68    | 104 = 0x68    |
+| Pad 4               | 105 = 0x69     | 105 = 0x69    | 105 = 0x69    |
+| Pad 5               | 106 = 0x6A     | 106 = 0x6A    | 106 = 0x6A    |
+| Pad 6               | 107 = 0x6B     | 107 = 0x6B    | 107 = 0x6B    |
+| Pad 7               | 108 = 0x6C     | 108 = 0x6C    | 108 = 0x6C    |
+| Pad 8               | 109 = 0x6D     | 109 = 0x6D    | 109 = 0x6D    |
 
 Grave limitation:
 
