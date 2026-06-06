@@ -183,10 +183,49 @@ Display SysEx messages can be observed on USB using Wireshark (port "Minilab3 AL
 
 ## KeyLab Essential Mk3
 
-Reconstructed from User Guide and MIDI Control Center
-
 MIDI ports, as per the manual:
+
 • `KL Essential 61 mk3 MIDI`
 • `KL Essential 61 mk3 DINTHRU`
 • `KL Essential 61 mk3 MCU/HUI`
 • `KL Essential 61 mk3 ALV` "Transmits screen messages from Analog Lab V to KeyLab Essential"
+
+Key mappings, as per MIDI Control Center:
+| Item | Arturia mode |
+|--|--|
+| Button 1 below display | 30 |
+| Button 2 below display | 31 |
+| Button 3 below display | 86 |
+| Button 4 below display | 87 |
+| Main Knob | 114 |
+| Main Knob Click | 115 |
+| DAW Save | 52 |
+| DAW Undo | 54 | 
+| DAW Redo | 55 |
+| DAW Loop | 24 |
+| DAW Prev | 25 |
+| DAW Next | 26 |
+| DAW Metro | 27 |
+| DAW Stop | 20 |
+| DAW Start | 21 |
+| DAW Rec | 22 |
+| DAW Tap | 23 |
+| Knob 1 | 74 |
+| Knob 2 | 71 |
+| Knob 3 | 76 |
+| Knob 4 | 77 |
+| Knob 5 | 93 |
+| Knob 6 | 18 |
+| Knob 7 | 19 |
+| Knob 8 | 16 |
+| Knob 9 | 17 |
+| Fader 1 | 73 |
+| Fader 2 | 75 |
+| Fader 3 | 79 |
+| Fader 4 | 72 |
+| Fader 5 | 80 |
+| Fader 6 | 81 |
+| Fader 7 | 82 |
+| Fader 8 | 83 |
+| Fader 9 | 85 |
+|  |  |
